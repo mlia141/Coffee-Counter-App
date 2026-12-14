@@ -1,0 +1,30 @@
+body {
+  background-image: url(https://imgs.search.brave.com/Q5PFeom3ngq1aQlqjRnxJrNHTcLy4V7HeUM-UeQzjkg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vcGlsZS1jb2Zm/ZWUtYmVhbnMtd2l0/aC13aGl0ZS1iYWNr/Z3JvdW5kXzEwNDAz/MzUtMTA5NjU0Lmpw/Zz9nYT1HQTEuMS44/MzI1MTM5ODkuMTc5/NDQ2NDI0NyZzZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA);
+  background-image: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  color:rgb(0, 255, 42);
+  font-size: 24px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  background-color: rgb(39, 39, 39);
+  padding: 2px 10px;
+  border-radius: 5px;
+}
+
+.description {
+  color:rgb(0, 255, 42);
+  font-size: 24px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  background-color: rgb(105, 105, 105);
+  padding: 2px 8px;
+  border-radius: 5px;
+}
+
+.count {
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: 24px;
+}
